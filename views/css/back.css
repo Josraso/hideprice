@@ -1,0 +1,447 @@
+/**
+ * Hide Price Module - Back Office Styles COMPLETO
+ * Ubicación: /modules/hideprice/views/css/back.css
+ */
+
+/* Panel principal */
+.panel {
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    border: none;
+}
+
+.panel-heading {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-radius: 8px 8px 0 0;
+    padding: 15px 20px;
+    border: none;
+}
+
+.panel-heading i {
+    margin-right: 10px;
+}
+
+.panel-body {
+    padding: 25px;
+}
+
+/* Pestañas mejoradas */
+.nav-tabs {
+    border-bottom: 2px solid #667eea;
+}
+
+.nav-tabs > li > a {
+    color: #495057;
+    font-weight: 600;
+    border-radius: 8px 8px 0 0;
+    transition: all 0.3s ease;
+}
+
+.nav-tabs > li.active > a,
+.nav-tabs > li.active > a:hover,
+.nav-tabs > li.active > a:focus {
+    background-color: #667eea;
+    color: white;
+    border-color: #667eea;
+}
+
+.nav-tabs > li > a:hover {
+    background-color: #f8f9fa;
+    border-color: #e9ecef;
+}
+
+.tab-content {
+    background: white;
+    border-radius: 0 0 8px 8px;
+}
+
+/* Búsqueda de productos mejorada */
+#product-search {
+    border-radius: 8px;
+    border: 2px solid #e9ecef;
+    padding: 12px 15px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+#product-search:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 0 0.2rem rgba(102,126,234,.25);
+    outline: none;
+}
+
+#product-search-results {
+    border-radius: 6px;
+}
+
+#product-search-results .products-results {
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.product-result-item {
+    transition: all 0.2s ease;
+    border-left: 4px solid transparent;
+}
+
+.product-result-item:hover {
+    border-left-color: #667eea;
+    transform: translateX(5px);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Árbol de categorías mejorado */
+.category-tree-list {
+    border-radius: 6px;
+}
+
+#category-search {
+    border-radius: 6px;
+    border: 1px solid #ced4da;
+    padding: 8px 12px;
+    transition: border-color 0.3s ease;
+}
+
+#category-search:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 0 0.2rem rgba(102,126,234,.25);
+    outline: none;
+}
+
+.category-item {
+    transition: background-color 0.2s ease;
+}
+
+.category-item:hover {
+    background-color: #f1f3f4 !important;
+}
+
+.category-item label {
+    width: 100%;
+    margin: 0;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+.category-checkbox {
+    margin-right: 8px !important;
+    transform: scale(1.3);
+    cursor: pointer;
+}
+
+.category-name {
+    font-weight: 500;
+    flex-grow: 1;
+}
+
+/* Botón de aplicar categorías */
+#btn-apply-categories {
+    background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+    border: none;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+#btn-apply-categories:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+/* Tabla de productos configurados */
+.table {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    margin-top: 20px;
+}
+
+.table th {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    font-weight: 600;
+    border: none;
+    padding: 15px 12px;
+    text-align: center;
+}
+
+.table td {
+    padding: 12px;
+    vertical-align: middle;
+    border-top: 1px solid #e9ecef;
+}
+
+.table tbody tr:hover {
+    background-color: #f8f9fa;
+    transition: background-color 0.2s ease;
+}
+
+/* Estados de productos */
+.label {
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.label-success {
+    background-color: #28a745;
+    color: white;
+}
+
+.label-danger {
+    background-color: #dc3545;
+    color: white;
+}
+
+/* Botones de acción en tabla */
+.btn-xs {
+    padding: 4px 8px;
+    font-size: 11px;
+    border-radius: 4px;
+    margin-right: 3px;
+    transition: all 0.2s ease;
+    min-width: 60px;
+}
+
+.btn-xs:hover {
+    transform: translateY(-1px);
+}
+
+.update-product {
+    background-color: #17a2b8;
+    border-color: #17a2b8;
+    color: white;
+}
+
+.update-product:hover {
+    background-color: #138496;
+    border-color: #117a8b;
+    color: white;
+}
+
+.toggle-product {
+    min-width: 70px;
+}
+
+.remove-product {
+    background-color: #dc3545;
+    border-color: #dc3545;
+    color: white;
+}
+
+.remove-product:hover {
+    background-color: #c82333;
+    border-color: #bd2130;
+    color: white;
+}
+
+/* Campo de texto personalizado */
+.product-custom-text {
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    padding: 6px 10px;
+    font-size: 12px;
+    width: 100%;
+    transition: border-color 0.2s ease;
+}
+
+.product-custom-text:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 0 0.2rem rgba(102,126,234,.25);
+    outline: none;
+}
+
+/* Alertas personalizadas */
+.hideprice-alert {
+    border-radius: 8px;
+    margin-bottom: 15px;
+    padding: 12px 16px;
+    border-left: 4px solid;
+    animation: slideInDown 0.3s ease;
+}
+
+.hideprice-alert i {
+    margin-right: 8px;
+    font-size: 16px;
+}
+
+.alert-success {
+    background-color: #d4edda;
+    border-left-color: #28a745;
+    color: #155724;
+}
+
+.alert-danger {
+    background-color: #f8d7da;
+    border-left-color: #dc3545;
+    color: #721c24;
+}
+
+.alert-warning {
+    background-color: #fff3cd;
+    border-left-color: #ffc107;
+    color: #856404;
+}
+
+.alert-info {
+    background-color: #d1ecf1;
+    border-left-color: #17a2b8;
+    color: #0c5460;
+}
+
+/* Animaciones */
+@keyframes slideInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.success-bg {
+    background-color: #d4edda !important;
+    transition: background-color 3s ease;
+}
+
+/* Loading states */
+.icon-spin {
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Configuración general */
+.form-group label {
+    font-weight: 600;
+    color: #495057;
+    margin-bottom: 5px;
+}
+
+.form-control {
+    border-radius: 6px;
+    border: 1px solid #ced4da;
+    transition: all 0.2s ease;
+}
+
+.form-control:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 0 0.2rem rgba(102,126,234,.25);
+}
+
+/* Switch personalizado */
+.switch input[type="radio"] {
+    margin-right: 8px;
+}
+
+/* Select personalizado */
+select.form-control {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='m6 8 4 4 4-4'/%3e%3c/svg%3e");
+    background-position: right 8px center;
+    background-repeat: no-repeat;
+    background-size: 16px 12px;
+    padding-right: 40px;
+}
+
+/* Botón de guardar */
+.btn-default[name="submitHidePriceModule"] {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border: none;
+    color: white;
+    padding: 10px 25px;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-default[name="submitHidePriceModule"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    color: white;
+}
+
+/* Estados de hover mejorados */
+.list-group-item:hover .btn-xs {
+    opacity: 1;
+}
+
+.list-group-item .btn-xs {
+    opacity: 0.8;
+    transition: opacity 0.2s ease;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .panel-body {
+        padding: 15px;
+    }
+    
+    .table-responsive {
+        font-size: 12px;
+    }
+    
+    .btn-xs {
+        font-size: 10px;
+        padding: 2px 6px;
+        margin: 1px;
+    }
+    
+    .product-custom-text {
+        font-size: 11px;
+    }
+    
+    #product-search {
+        font-size: 14px;
+        padding: 10px;
+    }
+}
+
+/* Indicadores de estado */
+.status-indicator {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    margin-right: 5px;
+}
+
+.status-indicator.active {
+    background-color: #28a745;
+}
+
+.status-indicator.inactive {
+    background-color: #dc3545;
+}
+
+/* Mejoras de accesibilidad */
+.btn:focus,
+.form-control:focus,
+input[type="checkbox"]:focus {
+    outline: 2px solid #667eea;
+    outline-offset: 2px;
+}
+
+/* Estilos para campos vacíos */
+.no-products-message {
+    text-align: center;
+    padding: 40px;
+    color: #6c757d;
+    font-size: 16px;
+}
+
+.no-products-message i {
+    font-size: 48px;
+    margin-bottom: 15px;
+    color: #dee2e6;
+}
